@@ -14,7 +14,7 @@
   ],
   "main": "Gruntfile.js",
   "engines": {
-    "node": ">= 22.23.5"
+    "node": ">= 26.14.0"
   },
   "license": "MIT",
   "scripts": {
@@ -39,7 +39,7 @@
   },
   "snyk": true,
   "volta": {
-    "node": "22.23.5",
+    "node": "26.14.0",
     "npm": "12.2.3"
   }
 }
